@@ -1,0 +1,16 @@
+{
+  "name": "pesca-gacha-venezuela",
+  "version": "1.0.0",
+  "description": "Mini juego gacha pixel art de pesca en Venezuela",
+  "scripts": {
+    "sync": "npx cap sync android",
+    "build-apk": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
